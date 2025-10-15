@@ -1,6 +1,6 @@
-const brokenLoop = (start, end) => {
+const brokenLoop = () => {
   let result = '';
-  for (let i = start; i < end; i += 2) {
+  for (let i = 0; i >= 0; i += 2) {
     result += i;
   }
   return result;
